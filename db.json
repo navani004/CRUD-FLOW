@@ -1,0 +1,166 @@
+{
+  "groceries": [
+    {
+      "id": "3",
+      "name": "Milk",
+      "quantity": 2,
+      "category": "Dairy"
+    },
+    {
+      "id": "4",
+      "name": "Rice",
+      "quantity": 5,
+      "category": "Grains"
+    },
+    {
+      "id": "5",
+      "name": "Bread",
+      "quantity": 3,
+      "category": "Bakery"
+    },
+    {
+      "id": "6",
+      "name": "Chicken",
+      "quantity": 4,
+      "category": "Meat"
+    },
+    {
+      "id": "7",
+      "name": "Fish",
+      "quantity": 3,
+      "category": "Fish"
+    },
+    {
+      "id": "8",
+      "name": "Juice",
+      "quantity": 6,
+      "category": "Beverages"
+    },
+    {
+      "id": "9",
+      "name": "Chips",
+      "quantity": 9,
+      "category": "Snacks"
+    },
+    {
+      "id": "10",
+      "name": "Oil",
+      "quantity": 1,
+      "category": "Oil"
+    },
+    {
+      "id": "11",
+      "name": "Onion",
+      "quantity": 8,
+      "category": "Vegetables"
+    },
+    {
+      "id": "12",
+      "name": "Banana",
+      "quantity": 12,
+      "category": "Fruits"
+    },
+    {
+      "id": "13",
+      "name": "Butter",
+      "quantity": 2,
+      "category": "Dairy"
+    },
+    {
+      "id": "14",
+      "name": "Wheat",
+      "quantity": 7,
+      "category": "Grains"
+    },
+    {
+      "id": "15",
+      "name": "Cake",
+      "quantity": 1,
+      "category": "Bakery"
+    },
+    {
+      "id": "16",
+      "name": "Mutton",
+      "quantity": 3,
+      "category": "Meat"
+    },
+    {
+      "id": "17",
+      "name": "Prawns",
+      "quantity": 4,
+      "category": "Fish"
+    },
+    {
+      "id": "18",
+      "name": "Soda",
+      "quantity": 5,
+      "category": "Beverages"
+    },
+    {
+      "id": "19",
+      "name": "Cookies",
+      "quantity": 8,
+      "category": "Snacks"
+    },
+    {
+      "id": "20",
+      "name": "Ghee",
+      "quantity": 2,
+      "category": "Oil"
+    },
+    {
+      "id": "21",
+      "name": "Potato",
+      "quantity": 6,
+      "category": "Vegetables"
+    },
+    {
+      "id": "22",
+      "name": "Mango",
+      "quantity": 5,
+      "category": "Fruits"
+    },
+    {
+      "id": "23",
+      "name": "Curd",
+      "quantity": 3,
+      "category": "Dairy"
+    },
+    {
+      "id": "24",
+      "name": "Barley",
+      "quantity": 2,
+      "category": "Grains"
+    },
+    {
+      "id": "25",
+      "name": "Croissant",
+      "quantity": 4,
+      "category": "Bakery"
+    },
+    {
+      "id": "26",
+      "name": "Sausage",
+      "quantity": 6,
+      "category": "Meat"
+    },
+    {
+      "id": "27",
+      "name": "Crab",
+      "quantity": 3,
+      "category": "Fish"
+    },
+    {
+      "id": "28",
+      "name": "Tea",
+      "quantity": 5,
+      "category": "Beverages"
+    },
+    {
+      "id": "29",
+      "name": "Namkeen",
+      "quantity": 7,
+      "category": "Snacks"
+    }
+  ]
+}
